@@ -6,11 +6,11 @@
 
 평소에는 PC 시각을 보고, 예매나 신청을 앞두고는 웹사이트 시각과 남은 시간을 함께 확인하세요.
 
-### [↓ Windows 11 x64용 ZIP 다운로드](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.3/clockon-0.1.0-preview.3-windows-x64.zip)
+### [↓ Windows 11 x64용 ZIP 다운로드](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.4/clockon-0.1.0-preview.4-windows-x64.zip)
 
-**v0.1.0-preview.3** · 설치 없이 실행 · 게시자 서명 없는 시험판
+**v0.1.0-preview.4** · 설치 없이 실행 · 게시자 서명 없는 시험판
 
-[릴리스 안내](https://github.com/gbh-gbh/clockon-releases/releases/tag/v0.1.0-preview.3) · [파일 검증용 SHA-256](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.3/clockon-0.1.0-preview.3-windows-x64.zip.sha256) · [모든 버전](https://github.com/gbh-gbh/clockon-releases/releases)
+[릴리스 안내](https://github.com/gbh-gbh/clockon-releases/releases/tag/v0.1.0-preview.4) · [파일 검증용 SHA-256](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.4/clockon-0.1.0-preview.4-windows-x64.zip.sha256) · [모든 버전](https://github.com/gbh-gbh/clockon-releases/releases)
 
 ![같은 시각을 흰색 미니멀, 초록색 세그먼트, 어두운 배경의 고대비로 표시한 테마 예시](docs/images/clockon-themes.svg)
 
@@ -18,7 +18,7 @@
 
 ## 처음 실행하기
 
-1. 위의 **Windows 11 x64용 ZIP 다운로드**를 누르세요. 릴리스 페이지에서는 **Assets** 아래 `clockon-0.1.0-preview.3-windows-x64.zip`을 선택하세요. `Source code (zip)`에는 실행 파일이 없습니다.
+1. 위의 **Windows 11 x64용 ZIP 다운로드**를 누르세요. 릴리스 페이지에서는 **Assets** 아래 `clockon-0.1.0-preview.4-windows-x64.zip`을 선택하세요. `Source code (zip)`에는 실행 파일이 없습니다.
 2. 받은 ZIP을 우클릭해 **모두 압축 풀기**를 선택한 뒤, 압축을 푼 폴더에서 `ClockOn.exe`를 실행하세요. 처음에는 주 모니터 오른쪽 위에 시계가 나타납니다.
 3. **숫자를 끌어** 원하는 곳에 놓으세요. 화면 가장자리에 자동으로 붙습니다. 자유롭게 배치하려면 `Shift`를 누른 채 놓으세요.
 4. **시계 우클릭 → 설정** 또는 `Ctrl+Shift+F10`으로 설정을 여세요. 미리보기에서 모양을 확인하고 **적용**을 누르면 위젯이 바뀝니다.
@@ -27,6 +27,13 @@
 > 이 시험판에는 게시자 서명이 없어 Windows가 경고를 표시하거나 조직 정책에 따라 실행을 제한할 수 있습니다. 다운로드 출처와 파일을 확인하고 사용 중인 PC의 보안 정책을 따라 주세요.
 
 ## 이번 버전에서 달라진 점
+
+웹사이트 기준 알림을 몇 시간 전에 미리 예약할 수 있습니다. 웹 시계의 자동 새로고침 한도 1시간이 지나도 **예약에 맞춰 사이트 시각을 다시 확인합니다.** 화면 표시와 짧은 간격으로 계속되는 반복 알림에는 기존 한도가 적용됩니다.
+
+- **예매가 20시이고 사전 알림음이 1분 전이라면** 사이트 시각을 처음 확인한 뒤, 다른 조회가 필요 없을 때는 쉬었다가 19시 54분부터 다시 확인합니다.
+- **알림 대기 중**에는 설정에서 다음 조회 시각을 볼 수 있습니다. **사이트 시각 확인 불가**가 표시되면 주소와 네트워크를 확인해 주세요. 유효한 사이트 시각을 얻지 못하면 PC 시각으로 대신 알리지 않습니다.
+
+## 카운트다운과 알림 설정
 
 - **달력과 시각 선택기**로 카운트다운 목표를 정하세요. **+10분**이나 **다음 정각**을 누르면 목표가 바로 채워집니다. **시간대 목록**에서 ‘서울’이나 ‘뉴욕’으로 검색할 수도 있습니다.
 - **지정 시각 알림**에 한 번·매일·요일별 예약을 최대 20개까지 등록하세요. 예매는 한 번만, 출근 준비는 평일에만 알릴 수 있습니다.
@@ -101,10 +108,10 @@
 <details>
 <summary><strong>다운로드한 ZIP을 확인하려면 어떻게 하나요?</strong></summary>
 
-[SHA-256 파일](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.3/clockon-0.1.0-preview.3-windows-x64.zip.sha256)을 열고, ZIP이 있는 폴더에서 PowerShell로 아래 명령을 실행하세요. 출력된 `Hash`가 파일에 적힌 64자리 값과 같은지 대소문자 구분 없이 비교하세요. 값이 다르면 실행하지 마세요.
+[SHA-256 파일](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.4/clockon-0.1.0-preview.4-windows-x64.zip.sha256)을 열고, ZIP이 있는 폴더에서 PowerShell로 아래 명령을 실행하세요. 출력된 `Hash`가 파일에 적힌 64자리 값과 같은지 대소문자 구분 없이 비교하세요. 값이 다르면 실행하지 마세요.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\clockon-0.1.0-preview.3-windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\clockon-0.1.0-preview.4-windows-x64.zip'
 ```
 
 SHA-256은 받은 파일이 게시된 파일과 일치하는지 확인하는 값입니다. 게시자 서명을 대신하지 않습니다.
