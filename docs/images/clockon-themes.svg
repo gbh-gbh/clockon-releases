@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="210" viewBox="0 0 1080 210" role="img" aria-labelledby="title desc">
+  <title id="title">ClockOn · 미니멀, 세그먼트, 고대비</title>
+  <desc id="desc">저녁 산 풍경 위에 18시 24분 36초를 세 가지 테마로 표시한 예시</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".18">
+      <stop stop-color="#243c63"/><stop offset=".5" stop-color="#102d38"/><stop offset="1" stop-color="#795d72"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="1" y2="0">
+      <stop stop-color="#152a4a"/><stop offset=".5" stop-color="#0b2532"/><stop offset="1" stop-color="#443d5b"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="210" rx="18"/></clipPath>
+    <path id="h" d="M4.5 2l2-2h11l2 2-2 2h-11z"/>
+    <path id="v" d="M4 2.5l2 2v10l-2 2-2-2v-10z"/>
+    <g id="right"><use xlink:href="#v" x="16"/><use xlink:href="#v" x="16" y="15"/></g>
+    <g id="bars"><use xlink:href="#h"/><use xlink:href="#h" y="15"/><use xlink:href="#h" y="30"/></g>
+    <g id="eight"><use xlink:href="#bars"/><use xlink:href="#v"/><use xlink:href="#v" y="15"/><use xlink:href="#right"/></g>
+    <g id="two"><use xlink:href="#bars"/><use xlink:href="#v" x="16"/><use xlink:href="#v" y="15"/></g>
+    <g id="four"><use xlink:href="#v"/><use xlink:href="#h" y="15"/><use xlink:href="#right"/></g>
+    <g id="three"><use xlink:href="#bars"/><use xlink:href="#right"/></g>
+    <g id="six"><use xlink:href="#bars"/><use xlink:href="#v"/><use xlink:href="#v" y="15"/><use xlink:href="#v" x="16" y="15"/></g>
+    <g id="dots"><circle cx="4.5" cy="11" r="2.15"/><circle cx="4.5" cy="23" r="2.15"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="210" fill="url(#sky)"/>
+    <circle cx="997" cy="50" r="19" fill="#ffe0bd"/>
+    <path fill="#c2d0e5" opacity=".12" d="M0 103l57 8 73 23 102-28 87 41 76-11 94 20 82-27 64 14 205-61 68 25 111-39 61 14v128H0z"/>
+    <path fill="url(#ridge)" d="M0 137l72-14 93 27 58-4 93 21 123-32 159 29 91-28 36 5 77-22 111 32 167-46v105H0z"/>
+    <path fill="#0a1b2c" opacity=".84" d="M0 151l123 23 80-5 172 35 121-25 132 8 171-30 135 26 146-32v59H0z"/>
+    <path stroke="#fff" stroke-opacity=".18" d="M360 40v130m360-130v130"/>
+    <rect x="763" y="45" width="274" height="85" rx="9" fill="#161b22"/>
+    <g text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="48" fill="white">
+      <text x="180" y="103">18:24:36</text>
+      <text x="900" y="103">18:24:36</text>
+    </g>
+    <g fill="#61f6a8" transform="translate(426.6 63.2) scale(1.4)">
+      <use xlink:href="#right"/><use xlink:href="#eight" x="24"/><use xlink:href="#dots" x="48"/>
+      <use xlink:href="#two" x="57"/><use xlink:href="#four" x="81"/><use xlink:href="#dots" x="105"/>
+      <use xlink:href="#three" x="114"/><use xlink:href="#six" x="138"/>
+    </g>
+    <g fill="#f4f8ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" font-weight="bold">
+      <text x="180" y="166">MINIMAL</text><text x="540" y="166">SEGMENT</text><text x="900" y="166">HIGH CONTRAST</text>
+    </g>
+  </g>
+</svg>
