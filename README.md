@@ -6,11 +6,11 @@
 
 평소에는 PC 시각을 보고, 예매나 신청을 앞두고는 웹사이트 시각과 남은 시간을 함께 확인하세요.
 
-### [↓ Windows 11 x64용 ZIP 다운로드](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.1/clockon-0.1.0-preview.1-windows-x64.zip)
+### [↓ Windows 11 x64용 ZIP 다운로드](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.2/clockon-0.1.0-preview.2-windows-x64.zip)
 
-**v0.1.0-preview.1** · 설치 없이 실행 · 게시자 서명 없는 시험판
+**v0.1.0-preview.2** · 설치 없이 실행 · 게시자 서명 없는 시험판
 
-[릴리스 안내](https://github.com/gbh-gbh/clockon-releases/releases/tag/v0.1.0-preview.1) · [파일 검증용 SHA-256](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.1/clockon-0.1.0-preview.1-windows-x64.zip.sha256) · [모든 버전](https://github.com/gbh-gbh/clockon-releases/releases)
+[릴리스 안내](https://github.com/gbh-gbh/clockon-releases/releases/tag/v0.1.0-preview.2) · [파일 검증용 SHA-256](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.2/clockon-0.1.0-preview.2-windows-x64.zip.sha256) · [모든 버전](https://github.com/gbh-gbh/clockon-releases/releases)
 
 ![같은 시각을 흰색 미니멀, 초록색 세그먼트, 어두운 배경의 고대비로 표시한 테마 예시](docs/images/clockon-themes.svg)
 
@@ -18,13 +18,19 @@
 
 ## 처음 실행하기
 
-1. 위의 **Windows 11 x64용 ZIP 다운로드**를 누르세요. 릴리스 페이지에서는 **Assets** 아래 `clockon-0.1.0-preview.1-windows-x64.zip`을 선택하세요. `Source code (zip)`에는 실행 파일이 없습니다.
+1. 위의 **Windows 11 x64용 ZIP 다운로드**를 누르세요. 릴리스 페이지에서는 **Assets** 아래 `clockon-0.1.0-preview.2-windows-x64.zip`을 선택하세요. `Source code (zip)`에는 실행 파일이 없습니다.
 2. 받은 ZIP을 우클릭해 **모두 압축 풀기**를 선택한 뒤, 압축을 푼 폴더에서 `ClockOn.exe`를 실행하세요. 처음에는 주 모니터 오른쪽 위에 시계가 나타납니다.
 3. **숫자를 끌어** 원하는 곳에 놓으세요. 화면 가장자리에 자동으로 붙습니다. 자유롭게 배치하려면 `Shift`를 누른 채 놓으세요.
 4. **시계 우클릭 → 설정** 또는 `Ctrl+Shift+F10`으로 설정을 여세요. 미리보기에서 모양을 확인하고 **적용**을 누르면 위젯이 바뀝니다.
 
 > [!NOTE]
 > 이 시험판에는 게시자 서명이 없어 Windows가 경고를 표시하거나 조직 정책에 따라 실행을 제한할 수 있습니다. 다운로드 출처와 파일을 확인하고 사용 중인 PC의 보안 정책을 따라 주세요.
+
+## 이번 버전에서 달라진 점
+
+- **적용할 변경 사항을 바로 확인하세요.** 설정을 바꾸면 하단의 변경 표시와 **적용** 버튼이 강조됩니다. 입력 오류가 있으면 하단 안내를 눌러 해당 메뉴로 이동하세요.
+- **웹사이트 시계를 바로 새로고칠 수 있습니다.** 시계나 알림 영역의 아이콘을 우클릭하면 **설정…** 바로 아래에 **웹사이트 시계 새로고침**이 있습니다. 조회 중이거나 대기 중이면 선택할 수 없습니다. 조회에 실패한 뒤 다시 시도할 수 있게 되면 **웹사이트 시계 다시 연결**로 바뀝니다.
+- **위젯을 숨겨도 앱은 계속 실행됩니다.** 시계가 보이면 **위젯 숨기기**가, 숨겨져 있으면 **위젯 표시**가 나타납니다. 앱을 완전히 닫으려면 메뉴 맨 아래의 **ClockOn 종료**를 선택하세요.
 
 ## 어떤 시각을 볼까요?
 
@@ -64,7 +70,7 @@
 작업 표시줄 오른쪽 알림 영역에서 **ClockOn 아이콘을 우클릭**하세요. 아이콘이 안 보이면 `^`를 펼치세요.
 
 - 뒤쪽 창이 눌리면 **클릭 통과** 체크를 해제하세요.
-- 숨겼다면 **위젯 표시 / 숨기기**를, 위치를 찾기 어렵다면 **위치 초기화**를 선택하세요.
+- 숨겼다면 **위젯 표시**를, 위치를 찾기 어렵다면 **위치 초기화**를 선택하세요.
 - `ClockOn.exe`를 다시 실행하면 실행 중인 ClockOn의 설정창이 열립니다.
 
 </details>
@@ -79,17 +85,17 @@
 <details>
 <summary><strong>새 버전으로 바꿔도 설정이 남나요?</strong></summary>
 
-알림 영역의 ClockOn 아이콘을 우클릭해 **종료**한 다음 새 ZIP을 별도 폴더에 풀고 실행하세요. 같은 Windows 계정에서는 `%LOCALAPPDATA%\ClockOn\settings.json`에 저장된 설정과 즐겨찾기를 다시 사용합니다. 다른 PC로 ZIP만 옮기면 개인 설정은 따라가지 않습니다.
+알림 영역의 ClockOn 아이콘을 우클릭해 **ClockOn 종료**를 선택한 다음 새 ZIP을 별도 폴더에 풀고 실행하세요. 같은 Windows 계정에서는 `%LOCALAPPDATA%\ClockOn\settings.json`에 저장된 설정과 즐겨찾기를 다시 사용합니다. 다른 PC로 ZIP만 옮기면 개인 설정은 따라가지 않습니다.
 
 </details>
 
 <details>
 <summary><strong>다운로드한 ZIP을 확인하려면 어떻게 하나요?</strong></summary>
 
-[SHA-256 파일](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.1/clockon-0.1.0-preview.1-windows-x64.zip.sha256)을 열고, ZIP이 있는 폴더에서 PowerShell로 아래 명령을 실행하세요. 출력된 `Hash`가 파일에 적힌 64자리 값과 같은지 대소문자 구분 없이 비교하세요. 값이 다르면 실행하지 마세요.
+[SHA-256 파일](https://github.com/gbh-gbh/clockon-releases/releases/download/v0.1.0-preview.2/clockon-0.1.0-preview.2-windows-x64.zip.sha256)을 열고, ZIP이 있는 폴더에서 PowerShell로 아래 명령을 실행하세요. 출력된 `Hash`가 파일에 적힌 64자리 값과 같은지 대소문자 구분 없이 비교하세요. 값이 다르면 실행하지 마세요.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\clockon-0.1.0-preview.1-windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\clockon-0.1.0-preview.2-windows-x64.zip'
 ```
 
 SHA-256은 받은 파일이 게시된 파일과 일치하는지 확인하는 값입니다. 게시자 서명을 대신하지 않습니다.
